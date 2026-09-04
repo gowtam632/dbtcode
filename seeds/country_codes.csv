@@ -1,0 +1,9 @@
+country_code,country_name,region
+IN,India,APAC
+US,United States,NORTH_AMERICA
+UK,United Kingdom,EUROPE
+AU,Australia,APAC
+CA,Canada,NORTH_AMERICA
+DE,Germany,EUROPE
+SG,Singapore,APAC
+AE,United Arab Emirates,MEA
